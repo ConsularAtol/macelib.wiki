@@ -11,7 +11,7 @@ public class TestEnchantment extends Enchantment {
     }
 }
 ```
-**Remember to register it like so!**
+**Remember to register it!**
 ```
 public class TestEnchantments {
     public static final Enchantment TEST_ENCHANTMENT = registerEnchantment("test_enchantment", new TestEnchantment(Enchantment.Rarity.RARE, EquipmentSlot.MAINHAND));
